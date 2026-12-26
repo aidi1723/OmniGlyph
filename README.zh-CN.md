@@ -3,6 +3,8 @@
 [![PyPI](https://img.shields.io/pypi/v/omniglyph?label=PyPI)](https://pypi.org/project/omniglyph/)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.aidi1723%2Fomniglyph-blue)](https://registry.modelcontextprotocol.io/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aidi1723-omniglyph-815ef9d3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aidi1723-omniglyph-815ef9d3)
+
 
 > AI Agent 的本地符号真值层。  
 > 面向 Codex、OpenClaw、Claude Desktop 和自定义 Agent 的字符事实查询与术语标准化基础设施。
